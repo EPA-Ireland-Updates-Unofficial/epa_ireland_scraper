@@ -3,15 +3,15 @@
 <channel>
     <title>EPA Ireland - Recent Documents</title>
     <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper</link>
-    <description>Recent documents from EPA Ireland (from 2026-11-28.csv)</description>
-    <lastBuildDate>Sun, 29 Nov 2026 03:17:54 +0000</lastBuildDate>
-    <pubDate>Sun, 29 Nov 2026 03:17:54 +0000</pubDate>
+    <description>Recent documents from EPA Ireland (from 2026-11-30.csv)</description>
+    <lastBuildDate>Mon, 30 Nov 2026 03:23:47 +0000</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 03:23:47 +0000</pubDate>
     <item>
-        <title>Requests for Approval and Site Reports: Solvent Reclaim Unit</title>
-        <link>https://leap.epa.ie/licence-profile/P0969/compliance/return/a0a918db-e9d2-f111-8eda-005056be4ac2</link>
-        <description>Type: Requests for Approval and Site Reports<br>Date: 2026-11-26T00:00:00+00:00</description>
-        <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0969/compliance/return/a0a918db-e9d2-f111-8eda-005056be4ac2</guid>
+        <title>Requests for Approval and Site Reports: Groundwater Trigger Level Review Report</title>
+        <link>https://leap.epa.ie/licence-profile/W0201/compliance/return/9b7ae560-6ed4-f111-8eda-005056be4ac2</link>
+        <description>Type: Requests for Approval and Site Reports<br>Date: 2026-11-27T00:00:00+00:00</description>
+        <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/W0201/compliance/return/9b7ae560-6ed4-f111-8eda-005056be4ac2</guid>
     </item>
 </channel>
 </rss>
