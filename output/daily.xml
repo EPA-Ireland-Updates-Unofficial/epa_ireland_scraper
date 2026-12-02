@@ -3,29 +3,127 @@
 <channel>
     <title>EPA Ireland - Recent Documents</title>
     <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper</link>
-    <description>Recent documents from EPA Ireland (from 2026-12-01.csv)</description>
-    <lastBuildDate>Tue, 01 Dec 2026 03:26:19 +0000</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 03:26:19 +0000</pubDate>
+    <description>Recent documents from EPA Ireland (from 2026-12-02.csv)</description>
+    <lastBuildDate>Wed, 02 Dec 2026 04:30:42 +0000</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 04:30:42 +0000</pubDate>
     <item>
-        <title>Site Updates/Notifications: Response to EPA Report</title>
-        <link>https://leap.epa.ie/licence-profile/P0803/compliance/return/4017e958-efa2-f111-8eda-005056be4ac2</link>
-        <description>Type: Site Updates/Notifications<br>Date: 2026-11-30T00:00:00+00:00</description>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0803/compliance/return/4017e958-efa2-f111-8eda-005056be4ac2</guid>
+        <title>Site Updates/Notifications: Notification of works at Moycullen WWTP</title>
+        <link>https://leap.epa.ie/licence-profile/D0191/compliance/return/0da9d8ac-8d7f-f111-8ed8-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0191/compliance/return/0da9d8ac-8d7f-f111-8ed8-005056be4ac2</guid>
     </item>
     <item>
-        <title>Requests for Approval and Site Reports: Bund report.</title>
-        <link>https://leap.epa.ie/licence-profile/W0255/compliance/return/5be0a4ac-d1cb-f111-8eda-005056be4ac2</link>
-        <description>Type: Requests for Approval and Site Reports<br>Date: 2026-11-30T00:00:00+00:00</description>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/W0255/compliance/return/5be0a4ac-d1cb-f111-8eda-005056be4ac2</guid>
+        <title>Site Updates/Notifications: Advance Works Notification - Network Rehabilitation Galway City</title>
+        <link>https://leap.epa.ie/licence-profile/D0050/compliance/return/1b3aecf9-3cb3-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0050/compliance/return/1b3aecf9-3cb3-f111-8eda-005056be4ac2</guid>
     </item>
     <item>
-        <title>Requests for Approval and Site Reports: Ambient Monitoring frequency change request for Temperature and pH</title>
-        <link>https://leap.epa.ie/licence-profile/D0091/compliance/return/c2d88f56-a7c0-f111-8eda-005056be4ac2</link>
-        <description>Type: Requests for Approval and Site Reports<br>Date: 2026-11-30T00:00:00+00:00</description>
-        <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0091/compliance/return/c2d88f56-a7c0-f111-8eda-005056be4ac2</guid>
+        <title>Site Updates/Notifications: Notification of Upgrade Works at Ballaghaderreen WWTP.</title>
+        <link>https://leap.epa.ie/licence-profile/D0123/compliance/return/24c5f5f1-1c9b-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0123/compliance/return/24c5f5f1-1c9b-f111-8ed9-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: EPA Site Visit Supporting Documentation</title>
+        <link>https://leap.epa.ie/licence-profile/A0283/compliance/return/59259caf-13a6-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/A0283/compliance/return/59259caf-13a6-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Notification of works at Athenry WWTP</title>
+        <link>https://leap.epa.ie/licence-profile/D0193/compliance/return/5bc40abc-7795-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0193/compliance/return/5bc40abc-7795-f111-8ed9-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Power BI Microsoft excel worksheet</title>
+        <link>https://leap.epa.ie/licence-profile/W0012/compliance/return/70b4a48d-1ac3-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/W0012/compliance/return/70b4a48d-1ac3-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Notification of works at Athenry WWTP</title>
+        <link>https://leap.epa.ie/licence-profile/D0193/compliance/return/7677e965-7aa7-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0193/compliance/return/7677e965-7aa7-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: EPA Site Visit Supporting Documentation</title>
+        <link>https://leap.epa.ie/licence-profile/D0116/compliance/return/8def2d6d-12a6-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0116/compliance/return/8def2d6d-12a6-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Mallaranny WWTP Upgrade Works – IWSS Programme</title>
+        <link>https://leap.epa.ie/licence-profile/D0218/compliance/return/90849939-d99b-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0218/compliance/return/90849939-d99b-f111-8ed9-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Fermoy WW Network Report Aug 2026</title>
+        <link>https://leap.epa.ie/licence-profile/D0058/compliance/return/982e2952-f097-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0058/compliance/return/982e2952-f097-f111-8ed9-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Mallow WW Network Report Aug 2026</title>
+        <link>https://leap.epa.ie/licence-profile/D0052/compliance/return/b4510bab-ef97-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0052/compliance/return/b4510bab-ef97-f111-8ed9-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Advance Works Notification – Merlin Park WWPS- ESB Changeover works</title>
+        <link>https://leap.epa.ie/licence-profile/D0050/compliance/return/c98839a8-efad-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0050/compliance/return/c98839a8-efad-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: EPA Site Visit Supporting Documentation</title>
+        <link>https://leap.epa.ie/licence-profile/D0065/compliance/return/d950dad6-a9bd-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0065/compliance/return/d950dad6-a9bd-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Response for NC033588: Failure to provide/install infrastructure</title>
+        <link>https://leap.epa.ie/licence-profile/P1198/compliance/return/de478132-5637-f111-a37d-0050568a2d1a</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P1198/compliance/return/de478132-5637-f111-a37d-0050568a2d1a</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: EPA Site Visit Supporting Documentation</title>
+        <link>https://leap.epa.ie/licence-profile/D0071/compliance/return/e83afa61-a9bd-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/D0071/compliance/return/e83afa61-a9bd-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Response to NC033587: Failure to provide/install infrastructure</title>
+        <link>https://leap.epa.ie/licence-profile/P1198/compliance/return/ee939038-5537-f111-a37d-0050568a2d1a</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P1198/compliance/return/ee939038-5537-f111-a37d-0050568a2d1a</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Notification of Upgrade Works at Lecarrow WWTP</title>
+        <link>https://leap.epa.ie/licence-profile/A0277/compliance/return/f02fb5a7-1b9b-f111-8ed9-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-01T00:00:00+00:00</description>
+        <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/A0277/compliance/return/f02fb5a7-1b9b-f111-8ed9-005056be4ac2</guid>
     </item>
 </channel>
 </rss>
