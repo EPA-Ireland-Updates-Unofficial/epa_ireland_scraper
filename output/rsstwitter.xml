@@ -4,8 +4,8 @@
     <title>EPA Ireland - Recent CSV Files</title>
     <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper</link>
     <description>CSV files from the last 30 calendar days</description>
-    <lastBuildDate>Sat, 05 Dec 2026 04:30:09 +0000</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 04:30:09 +0000</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 04:27:18 +0000</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 04:27:18 +0000</pubDate>
     <item>
         <title>CSV: 2026-12-05.csv</title>
         <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper/blob/main/output/csv/daily/2026/12/2026-12-05.csv</link>
@@ -166,13 +166,6 @@
         <description>CSV file for 2026-11-07</description>
         <pubDate>Sat, 07 Nov 2026 03:55:12 +0000</pubDate>
         <guid isPermaLink="false">output/csv/daily/2026/11/2026-11-07.csv</guid>
-    </item>
-    <item>
-        <title>CSV: 2026-11-06.csv</title>
-        <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper/blob/main/output/csv/daily/2026/11/2026-11-06.csv</link>
-        <description>CSV file for 2026-11-06</description>
-        <pubDate>Fri, 06 Nov 2026 03:51:29 +0000</pubDate>
-        <guid isPermaLink="false">output/csv/daily/2026/11/2026-11-06.csv</guid>
     </item>
 </channel>
 </rss>
