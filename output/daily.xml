@@ -3,29 +3,50 @@
 <channel>
     <title>EPA Ireland - Recent Documents</title>
     <link>https://github.com/EPA-Ireland-Updates-Unofficial/epa_ireland_scraper</link>
-    <description>Recent documents from EPA Ireland (from 2026-12-05.csv)</description>
-    <lastBuildDate>Mon, 07 Dec 2026 04:30:03 +0000</lastBuildDate>
-    <pubDate>Mon, 07 Dec 2026 04:30:03 +0000</pubDate>
+    <description>Recent documents from EPA Ireland (from 2026-12-08.csv)</description>
+    <lastBuildDate>Tue, 08 Dec 2026 04:25:29 +0000</lastBuildDate>
+    <pubDate>Tue, 08 Dec 2026 04:25:29 +0000</pubDate>
     <item>
-        <title>Monitoring Returns: 3450-25-02 RTO Test Programme Report Version 1 App</title>
-        <link>https://leap.epa.ie/licence-profile/P0306/compliance/return/1e61a9a7-f0b1-f111-8eda-005056be4ac2</link>
-        <description>Type: Monitoring Returns<br>Date: 2026-12-04T00:00:00+00:00</description>
-        <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0306/compliance/return/1e61a9a7-f0b1-f111-8eda-005056be4ac2</guid>
+        <title>Site Updates/Notifications: Response to SV34442</title>
+        <link>https://leap.epa.ie/licence-profile/P0595/compliance/return/52a94aea-d7ce-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0595/compliance/return/52a94aea-d7ce-f111-8eda-005056be4ac2</guid>
     </item>
     <item>
-        <title>Requests for Approval and Site Reports: Biowaste treatment redundancy by chemical inactivation</title>
-        <link>https://leap.epa.ie/licence-profile/P1106/compliance/return/d275b456-69d4-f111-8eda-005056be4ac2</link>
-        <description>Type: Requests for Approval and Site Reports<br>Date: 2026-12-04T00:00:00+00:00</description>
-        <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P1106/compliance/return/d275b456-69d4-f111-8eda-005056be4ac2</guid>
+        <title>Monitoring Returns: Q3 2026 IEL Groundwater Monitoring Round Report</title>
+        <link>https://leap.epa.ie/licence-profile/P0014/compliance/return/7d04e4e4-6dc1-f111-8eda-005056be4ac2</link>
+        <description>Type: Monitoring Returns<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0014/compliance/return/7d04e4e4-6dc1-f111-8eda-005056be4ac2</guid>
     </item>
     <item>
-        <title>Incident: Breach of Emission Limit Value (ELV).</title>
-        <link>https://leap.epa.ie/licence-profile/P1117/compliance/incident/a807bf16-48d8-f111-8eda-005056be4ac2</link>
-        <description>Type: Incident<br>Date: 2026-12-02T00:00:00+00:00</description>
-        <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P1117/compliance/incident/a807bf16-48d8-f111-8eda-005056be4ac2</guid>
+        <title>Monitoring Returns: Q3 Air Abatement Bypass Report</title>
+        <link>https://leap.epa.ie/licence-profile/P0014/compliance/return/7f03c526-37be-f111-8eda-005056be4ac2</link>
+        <description>Type: Monitoring Returns<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0014/compliance/return/7f03c526-37be-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Response to SV34442</title>
+        <link>https://leap.epa.ie/licence-profile/P0595/compliance/return/91e44400-dcd2-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0595/compliance/return/91e44400-dcd2-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: Q3 2026 Air Emissions Monitoring</title>
+        <link>https://leap.epa.ie/licence-profile/P1168/compliance/return/df7c19b0-bed9-f111-8eda-005056be4ac2</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P1168/compliance/return/df7c19b0-bed9-f111-8eda-005056be4ac2</guid>
+    </item>
+    <item>
+        <title>Site Updates/Notifications: shut down of RTO (damian masterson)</title>
+        <link>https://leap.epa.ie/licence-profile/P0108/compliance/return/ece9a00a-a62e-f111-a37d-0050568a2d1a</link>
+        <description>Type: Site Updates/Notifications<br>Date: 2026-12-07T00:00:00+00:00</description>
+        <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+        <guid isPermaLink="false">https://leap.epa.ie/licence-profile/P0108/compliance/return/ece9a00a-a62e-f111-a37d-0050568a2d1a</guid>
     </item>
 </channel>
 </rss>
